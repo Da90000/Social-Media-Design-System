@@ -1,5 +1,7 @@
 # BD Fraud Checker — proposed promotional concept
 
+**Iteration status: rejected by the user for low design quality.** Retained as the original proposal record. The unfolding-label treatment was judged too literal and visually weak. Use the [revised concept directions and prompt](bd-fraud-checker-v2.md) as the current working proposal; that revision has not yet been accepted or rendered.
+
 **Status:** saved creative proposal, not a verified product specification, generated advertisement or actual app interface. Format: 1080 × 1350 px, 4:5 promotional post.
 
 The working assumption was that BD Fraud Checker lets merchants check courier delivery history using a customer's phone number. **That capability, its data coverage and its current behavior were unverified when this prompt was written.** The copy and history symbols below depend on that assumption. They must not be cited as evidence of a real feature, record, result or accuracy level.

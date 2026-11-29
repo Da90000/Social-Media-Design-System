@@ -8,7 +8,7 @@ A reusable reference library and working method for concept-led social media des
 2. Follow the [Creative workflow](docs/creative-workflow.md) for a new brief.
 3. Fill in the [Creative brief](templates/creative-brief.md), then adapt the [Design prompt template](templates/design-prompt.md).
 4. Review the result with the [Review checklist](docs/review-checklist.md).
-5. Study the [Soppiya BD Fraud Checker example](prompts/soppiya/bd-fraud-checker.md).
+5. Study the [revised Soppiya BD Fraud Checker concepts](prompts/soppiya/bd-fraud-checker-v2.md). The original unfolding-label prompt is retained as a rejected iteration.
 
 ## The reference study
 
@@ -65,7 +65,7 @@ Use `CHROME_PATH` if browser discovery needs an explicit executable path. This r
 ```text
 docs/                       Reusable design principles, workflow and review criteria
 templates/                  Brief and generation-prompt templates
-prompts/soppiya/             Proposed BD Fraud Checker promotional concept
+prompts/soppiya/             Revised concepts and the rejected first iteration
 references/images/          Original reference files in their original folders
 studies/design-ref-2026-11-29/
   *.md                      Full written analysis and complete concept indexes
