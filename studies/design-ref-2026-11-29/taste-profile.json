@@ -1,0 +1,128 @@
+{
+  "profile_version": "1.0",
+  "source": {
+    "label": "Design Ref collection reviewed 29 November 2026: 573 files in 23 folders",
+    "kind": "other",
+    "name": "Conceptual advertising, fashion and cultural reference collection",
+    "uri": "../../references/images",
+    "ownership": "unknown"
+  },
+  "jobs": [
+    "concept",
+    "hierarchy",
+    "composition",
+    "typography",
+    "color",
+    "lighting",
+    "material",
+    "cultural-direction"
+  ],
+  "context": {
+    "scope": "Every file inspected as a full-composition preview; 63 selected files individually enlarged across four reviews.",
+    "limits": "Interpretations of artifacts, not a personality assessment, audience experiment, brand-authorization check or commercial-performance audit.",
+    "reuse": "Extract conceptual relationships and formal rules; create new subject matter and execution for the actual brief."
+  },
+  "tags": [
+    "visual metaphor",
+    "miniature worlds",
+    "material detail",
+    "fashion identity",
+    "cultural objects",
+    "portfolio presentation"
+  ],
+  "observations": [
+    {
+      "dimension": "lighting and finish",
+      "evidence": "F01-023 exposes leather grain and metal edges with concentrated light on a dark background; F01-070 makes knit relief visible against timber.",
+      "interpretation": "Material-focused light can supply the visual argument for finish and encourage imagined touch.",
+      "confidence": 0.94
+    },
+    {
+      "dimension": "palette",
+      "evidence": "F22 repeats blue fields and pale objects; F18 repeats a green pack/environment relationship; F12 repeats orange-red and white.",
+      "interpretation": "Campaign continuity often follows package or subject color; these are local conventions, not universal color meanings.",
+      "confidence": 0.96
+    },
+    {
+      "dimension": "spatial geometry",
+      "evidence": "F06, F22 and F23 use a dominant object, small figures, an open headline zone and bottom credit grid.",
+      "interpretation": "An orderly frame helps an improbable object relationship stay readable.",
+      "confidence": 0.95
+    },
+    {
+      "dimension": "mood and semantic tension",
+      "evidence": "F17-020 contrasts fresh flowers across a keyboard with wilted flowers on Ctrl and Z; F17-027 repairs a broken heart-like mouse with a Photoshop bandage.",
+      "interpretation": "Tool metaphors portray repetition, creative fatigue and repair; they do not establish the maker's mental state.",
+      "confidence": 0.96
+    },
+    {
+      "dimension": "cultural direction",
+      "evidence": "F03 uses hal khata, kites and folk objects; F19 uses Bengali fruit-name wordplay.",
+      "interpretation": "Shared knowledge contributes to recognition and also limits who can fully decode a visual.",
+      "confidence": 0.94
+    }
+  ],
+  "signature": {},
+  "rules": [
+    {
+      "job": "concept",
+      "rule": "Translate one precise promise into a visible action, shape or material relationship.",
+      "evidence": "F22-021 road roller smooths cracked skin; F18-001 kibble forms a cat.",
+      "strength": "high",
+      "transferable": true
+    },
+    {
+      "job": "hierarchy",
+      "rule": "Give the viewer one clear dominant subject and a short verbal cue that supports the same meaning.",
+      "evidence": "F23-001 shuttlecock balanced on a net with a suspense headline.",
+      "strength": "high",
+      "transferable": true
+    },
+    {
+      "job": "material",
+      "rule": "Use lighting and crop to expose the actual material details that matter to the product.",
+      "evidence": "F01-023 leather belt; F01-070 knit polo; F07-005 green fabric macro.",
+      "strength": "high",
+      "transferable": true
+    },
+    {
+      "job": "composition",
+      "rule": "Use miniatures when the product's form or surface supplies a meaningful place for the action.",
+      "evidence": "F06-001 sweater mountain; F23-002 court within a racquet grip.",
+      "strength": "medium",
+      "transferable": true
+    },
+    {
+      "job": "cultural-direction",
+      "rule": "Choose a recognizable cultural action or object and check possible alternative readings with the intended audience.",
+      "evidence": "F03-019 ledger; F16 discipline-object lettering; F19 Langra wheelchair pun.",
+      "strength": "high",
+      "transferable": true
+    }
+  ],
+  "anti_rules": [
+    "Do not treat polished imagery or a metaphor as proof of product performance.",
+    "Do not recreate exact logos or pack details loosely; preserve verified identity assets.",
+    "Do not use tiny filler paragraphs as a substitute for readable, accurate product information.",
+    "Do not apply miniature people or surreal scenery where they weaken the product relationship.",
+    "Do not infer private personality or mental-health conditions from creative work.",
+    "Do not assume the archive is representative of all designers or that saved files are independent ads."
+  ],
+  "similarity_guard": {
+    "copy_risk": "high",
+    "protected_elements": [
+      "Existing marks and packaging",
+      "Distinctive original compositions",
+      "Named characters",
+      "Authored headlines"
+    ],
+    "must_transform": [
+      "Subject and narrative",
+      "Exact object combination",
+      "Composition",
+      "Wording",
+      "Brand and product relationship"
+    ]
+  },
+  "confidence": 0.93
+}

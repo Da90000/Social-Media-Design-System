@@ -1,0 +1,15 @@
+{
+  "scope": "Analysis of the current 573-file Design Ref collection",
+  "taste_state": {
+    "lighting": "Soft studio-style illumination and deliberate material highlights, alongside natural/editorial fashion lighting.",
+    "palette": "Saturated campaign fields in conceptual ads; neutral and coordinated palettes in quieter fashion work.",
+    "texture": "Knit, leather, skin, cream, food and metal surfaces repeatedly participate in the idea.",
+    "geometry": "Dominant product or object, short headline, open text zone, supporting detail grid; frequent scale changes.",
+    "mood": "Play, care, aspiration, belonging, renewal and creative fatigue, each tied to specific visible examples."
+  },
+  "strongest_rule": "Make a precise promise concrete through a product-relevant action or relationship.",
+  "main_quality_gap": "Large concept and atmosphere are more consistently finished than exact labels, supportable claims and practical customer information.",
+  "evidence_index": "manifest.json",
+  "human_report": "READ-ME-ANALYSIS.md",
+  "profile": "taste-profile.json"
+}

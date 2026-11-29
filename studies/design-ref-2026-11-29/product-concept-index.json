@@ -1,0 +1,647 @@
+[
+  {
+    "id": "F02-001",
+    "folder": "bag-ads-design",
+    "concept": "Presentation: campaign mosaic with blurred central portfolio title."
+  },
+  {
+    "id": "F02-002",
+    "folder": "bag-ads-design",
+    "concept": "Presentation: smaller cover of the same bag campaign mosaic."
+  },
+  {
+    "id": "F02-003",
+    "folder": "bag-ads-design",
+    "concept": "Presentation: green website-style campaign composition with floating image cards."
+  },
+  {
+    "id": "F02-004",
+    "folder": "bag-ads-design",
+    "concept": "Ad: sky-blue bag held up by hands, butterflies and feature annotations."
+  },
+  {
+    "id": "F02-005",
+    "folder": "bag-ads-design",
+    "concept": "Ad: blue bag presented in an open white gift box; unboxing and elegance."
+  },
+  {
+    "id": "F02-006",
+    "folder": "bag-ads-design",
+    "concept": "Ad: hand grips teal bag handle; grace/comfort and ownership cue."
+  },
+  {
+    "id": "F02-007",
+    "folder": "bag-ads-design",
+    "concept": "Ad: giant green bag among clouds, explored by tiny people and ladders."
+  },
+  {
+    "id": "F02-008",
+    "folder": "bag-ads-design",
+    "concept": "Ad: red bag held before a February 2026 calendar; daily style statement."
+  },
+  {
+    "id": "F02-009",
+    "folder": "bag-ads-design",
+    "concept": "Ad: green bag with search-field motif and feature callouts."
+  },
+  {
+    "id": "F02-010",
+    "folder": "bag-ads-design",
+    "concept": "Ad: pink bag with miniature people socializing; talk-of-the-town concept."
+  },
+  {
+    "id": "F02-011",
+    "folder": "bag-ads-design",
+    "concept": "Ad: supported green bag with hand on handle; gift and timelessness framing."
+  },
+  {
+    "id": "F02-012",
+    "folder": "bag-ads-design",
+    "concept": "Ad: red bag on mountain summit with tiny ladder; peak-of-elegance metaphor."
+  },
+  {
+    "id": "F11-001",
+    "folder": "ice-cream",
+    "concept": "Ad: ice-cream packets in a claw machine; winning/grabbing happiness."
+  },
+  {
+    "id": "F11-002",
+    "folder": "ice-cream",
+    "concept": "Ad: giant blue/pink packets surrounded by miniature people and leisure activities."
+  },
+  {
+    "id": "F11-003",
+    "folder": "ice-cream",
+    "concept": "Presentation: mosaic overview of the ice-cream campaign."
+  },
+  {
+    "id": "F11-004",
+    "folder": "ice-cream",
+    "concept": "Ad: children assemble a jigsaw depicting the packets; play and small smiles."
+  },
+  {
+    "id": "F11-005",
+    "folder": "ice-cream",
+    "concept": "Ad: overhead girl reaching into freezer for a packet; anticipation."
+  },
+  {
+    "id": "F11-006",
+    "folder": "ice-cream",
+    "concept": "Ad: friendly polar bear parachutes with a hanging packet; magical delivery."
+  },
+  {
+    "id": "F11-007",
+    "folder": "ice-cream",
+    "concept": "Presentation: campaign mosaic with enlarged polar-bear product presenter."
+  },
+  {
+    "id": "F11-008",
+    "folder": "ice-cream",
+    "concept": "Ad: polar bear presents packet and cone; mascot and package recognition."
+  },
+  {
+    "id": "F11-009",
+    "folder": "ice-cream",
+    "concept": "Ad: packets replace balloons above white outline hand; gift for moments."
+  },
+  {
+    "id": "F11-010",
+    "folder": "ice-cream",
+    "concept": "Ad: child sketches the packet character; drawing and affection."
+  },
+  {
+    "id": "F11-011",
+    "folder": "ice-cream",
+    "concept": "Prompt card: miniature world interacting with large ice-cream packets; variation of 002."
+  },
+  {
+    "id": "F11-012",
+    "folder": "ice-cream",
+    "concept": "Prompt card: overhead child draws the ice-cream character; variation of 010."
+  },
+  {
+    "id": "F11-013",
+    "folder": "ice-cream",
+    "concept": "Prompt card: packet-filled claw machine; source-scene explanation for 001."
+  },
+  {
+    "id": "F11-014",
+    "folder": "ice-cream",
+    "concept": "Prompt card: outlined hand and packet balloons; source-scene explanation for 009."
+  },
+  {
+    "id": "F11-015",
+    "folder": "ice-cream",
+    "concept": "Prompt card: bear parachute with packet; source-scene explanation for 006."
+  },
+  {
+    "id": "F11-016",
+    "folder": "ice-cream",
+    "concept": "Prompt card: polar bear foreground product presentation; explanation for 008."
+  },
+  {
+    "id": "F11-017",
+    "folder": "ice-cream",
+    "concept": "Prompt card: child reaches into open freezer; explanation for 005."
+  },
+  {
+    "id": "F11-018",
+    "folder": "ice-cream",
+    "concept": "Prompt card: children assemble packet jigsaw; explanation for 004."
+  },
+  {
+    "id": "F12-001",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Portfolio publicity: girl reads newspaper announcing the conceptual design project."
+  },
+  {
+    "id": "F12-002",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: father reveals Kinder Joy from briefcase to delighted child."
+  },
+  {
+    "id": "F12-003",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: reaching hand chooses Kinder Joy over other snacks/toy; product-choice framing."
+  },
+  {
+    "id": "F12-004",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: child discovers Kinder Joy in adult pocket; shared surprise."
+  },
+  {
+    "id": "F12-005",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: child throws pack into colorful bucket game; play and reward."
+  },
+  {
+    "id": "F12-006",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: mother and child at full grocery cart; parental yes and smiling child."
+  },
+  {
+    "id": "F12-007",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: child balances pack on forehead; playful challenge."
+  },
+  {
+    "id": "F12-008",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: overhead children reach toward raised pack; catching joy."
+  },
+  {
+    "id": "F12-009",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: child reaches to catch airborne pack; ready-set-joy action."
+  },
+  {
+    "id": "F12-010",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: girl hides by curtain holding pack, other children behind; hide-and-find."
+  },
+  {
+    "id": "F12-011",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Portfolio publicity: three mockup thumbnails and creator/project labels."
+  },
+  {
+    "id": "F12-012",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Portfolio publicity: child peers over newspaper with project announcement."
+  },
+  {
+    "id": "F12-013",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Portfolio publicity: child points to old television showing the project announcement."
+  },
+  {
+    "id": "F12-014",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: child runs toward viewer presenting pack, children behind; chase joy."
+  },
+  {
+    "id": "F12-015",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: schoolchildren race with sealed packs held in mouths; do-not-drop challenge."
+  },
+  {
+    "id": "F12-016",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: three children share an opened surprise moment; social joy."
+  },
+  {
+    "id": "F12-017",
+    "folder": "kinder-joy-conceptual",
+    "concept": "Ad: schoolgirl hides treat below desk; secret joy/mischief."
+  },
+  {
+    "id": "F14-001",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: hand holds milk bottle against sky; freshness/refreshment."
+  },
+  {
+    "id": "F14-002",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: girl points to bottles inside refrigerator while holding adult hand; requested taste."
+  },
+  {
+    "id": "F14-003",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: human and cartoon-cow hands hold bottle; sharing smiles."
+  },
+  {
+    "id": "F14-004",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: toddler reaches up to bottle on high ledge; irresistible wanting."
+  },
+  {
+    "id": "F14-005",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: overhead child hands find milk in grocery bag; discovery."
+  },
+  {
+    "id": "F14-006",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: hand reaches toward bottle/mango/drinks on hanging shelf; first pick."
+  },
+  {
+    "id": "F14-007",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: near-realistic cartoon cow presents milk with floating mango slices."
+  },
+  {
+    "id": "F14-008",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: flying cartoon cow carries giant bottle above mango crates; farm-to-fun."
+  },
+  {
+    "id": "F14-009",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: milk bottles on cooler and cricket equipment; between-play refreshment."
+  },
+  {
+    "id": "F14-010",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: mother opens and passes milk bottle to child; care and giving."
+  },
+  {
+    "id": "F14-011",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: cartoon cow pulls rope beside crate of bottles; too good to let go."
+  },
+  {
+    "id": "F14-012",
+    "folder": "milk-ad-visual",
+    "concept": "Ad: child on father's shoulders holds bottle; family care and reaching."
+  },
+  {
+    "id": "F15-001",
+    "folder": "mosquito-control-ad-visuals",
+    "concept": "Ad: mosquito cowboy/western showdown with aerosol; one-spray finality."
+  },
+  {
+    "id": "F15-002",
+    "folder": "mosquito-control-ad-visuals",
+    "concept": "Ad: aerosol stands beside doorway with dead mosquitoes outside; invisible-shield metaphor."
+  },
+  {
+    "id": "F15-003",
+    "folder": "mosquito-control-ad-visuals",
+    "concept": "Ad: aerosol on chessboard among defeated pieces/mosquitoes; outsmarting pests."
+  },
+  {
+    "id": "F15-004",
+    "folder": "mosquito-control-ad-visuals",
+    "concept": "Ad: can beside tiny coffin holding mosquito; no-return/finality metaphor."
+  },
+  {
+    "id": "F15-005",
+    "folder": "mosquito-control-ad-visuals",
+    "concept": "Ad: aerosol in red break-glass emergency case; urgency and quick action."
+  },
+  {
+    "id": "F15-006",
+    "folder": "mosquito-control-ad-visuals",
+    "concept": "Ad: mosquito travellers depart with luggage; goodbye/removal metaphor."
+  },
+  {
+    "id": "F15-007",
+    "folder": "mosquito-control-ad-visuals",
+    "concept": "Ad: can wears stethoscope beside mosquito on hospital bed; checkup metaphor."
+  },
+  {
+    "id": "F15-008",
+    "folder": "mosquito-control-ad-visuals",
+    "concept": "Ad: mosquito bodies and ghost outlines beside can; turn-mosquitoes-into-ghosts metaphor."
+  },
+  {
+    "id": "F18-001",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: spilled kibble forms a seated cat silhouette below pouch."
+  },
+  {
+    "id": "F18-002",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: three cats look up and claim the central pouch."
+  },
+  {
+    "id": "F18-003",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: extreme close-up cat in green sunglasses reflects a pouch in the lens."
+  },
+  {
+    "id": "F18-004",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: relaxed kitten hugs pouch on kibble with small pink hearts."
+  },
+  {
+    "id": "F18-005",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: kitten reaches up to miniature claw machine filled with pouches."
+  },
+  {
+    "id": "F18-006",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: cat searches in brown grocery bag beside pouch and other groceries."
+  },
+  {
+    "id": "F18-007",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: cats play tic-tac-toe; pouches form winning diagonal."
+  },
+  {
+    "id": "F18-008",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: isolated green/cream product pouch with cat-face packaging."
+  },
+  {
+    "id": "F18-009",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: startled cat holds pouch in circular spotlight on black field."
+  },
+  {
+    "id": "F18-010",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Presentation: small cover mosaic of finished pet-food campaign."
+  },
+  {
+    "id": "F18-011",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: kitten on gym bench lifts barbell with pouches as weights."
+  },
+  {
+    "id": "F18-012",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: isolated black P'nCa logo on white."
+  },
+  {
+    "id": "F18-013",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: pouch casts cat-shaped shadow on white ground."
+  },
+  {
+    "id": "F18-014",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Asset: cat paws hold a product-themed newspaper."
+  },
+  {
+    "id": "F18-015",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Related-project cover: Object Study conceptual-surrealism campaign mosaic."
+  },
+  {
+    "id": "F18-016",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Related-project cover: Eid-ul-Adha origami campaign mosaic."
+  },
+  {
+    "id": "F18-017",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Related-project cover: ice-cream campaign mosaic."
+  },
+  {
+    "id": "F18-018",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Related-project cover: mango-milk campaign mosaic."
+  },
+  {
+    "id": "F18-019",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Presentation plus prompt: kitten/easel project announcement with campaign tiles."
+  },
+  {
+    "id": "F18-020",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: kibble cat silhouette, every-piece-finds-its-cat copy."
+  },
+  {
+    "id": "F18-021",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: newspaper in paws, breaking-meows copy."
+  },
+  {
+    "id": "F18-022",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: three cats claim pouch, mine/no-mine copy."
+  },
+  {
+    "id": "F18-023",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: kitten lifts pouch weights, built-for-every-leap copy."
+  },
+  {
+    "id": "F18-024",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: cats and tic-tac-toe winning pouch diagonal."
+  },
+  {
+    "id": "F18-025",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: cat reaches through shutters toward pouch on table."
+  },
+  {
+    "id": "F18-026",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Closing panel: thanks for time and support; feedback invitation."
+  },
+  {
+    "id": "F18-027",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: kitten hugs pouch resting on kibble, pure-comfort copy."
+  },
+  {
+    "id": "F18-028",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: kitten at claw machine, one-more-try copy."
+  },
+  {
+    "id": "F18-029",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: pouch with cat-shaped shadow, cast-by-instinct copy."
+  },
+  {
+    "id": "F18-030",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Presentation: wide overview strip of completed pet-food campaign."
+  },
+  {
+    "id": "F18-031",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: cat caught with pouch in spotlight, busted copy."
+  },
+  {
+    "id": "F18-032",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: sunglasses cat reflecting pouch, cannot-look-away copy."
+  },
+  {
+    "id": "F18-033",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: cat in grocery bag, found-it copy."
+  },
+  {
+    "id": "F18-034",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Finished post plus prompt: cat claims pouch in locker, paws-off copy."
+  },
+  {
+    "id": "F18-035",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Project description: personal exploration, intent and Photoshop/Illustrator/Gemini AI tool disclosure."
+  },
+  {
+    "id": "F18-036",
+    "folder": "Social Media _ Conceptual Pet Food Advertisement Design __ Behance",
+    "concept": "Related-project cover: WISH Badminton conceptual campaign mosaic."
+  },
+  {
+    "id": "F19-001",
+    "folder": "summer-fruit-visuals",
+    "concept": "Concept poster: dense mango field, two people reach toward a fruit, vertical Bangla type."
+  },
+  {
+    "id": "F19-002",
+    "folder": "summer-fruit-visuals",
+    "concept": "Mockup: outdoor billboard displays Langra-versus-Haribhanga mango-name comparison."
+  },
+  {
+    "id": "F19-003",
+    "folder": "summer-fruit-visuals",
+    "concept": "Concept layout: wheelchair mango versus broken-pot mango; Bangla name/history comparison."
+  },
+  {
+    "id": "F19-004",
+    "folder": "summer-fruit-visuals",
+    "concept": "Concept poster: miniature crowd pushes giant mango beside Bangla type; aam/janata wordplay."
+  },
+  {
+    "id": "F19-005",
+    "folder": "summer-fruit-visuals",
+    "concept": "Concept poster: watermelon skin has a zipper revealing juicy flesh; tactile discovery."
+  },
+  {
+    "id": "F19-006",
+    "folder": "summer-fruit-visuals",
+    "concept": "Concept poster: tiny kayaker explores red river inside parted watermelon skin."
+  },
+  {
+    "id": "F19-007",
+    "folder": "summer-fruit-visuals",
+    "concept": "Concept poster: Langra mango sits in wheelchair facing oval mirror; literal name pun."
+  },
+  {
+    "id": "F19-008",
+    "folder": "summer-fruit-visuals",
+    "concept": "Mockup variant: outdoor billboard of the same mango-name comparison concept as 002."
+  },
+  {
+    "id": "F19-009",
+    "folder": "summer-fruit-visuals",
+    "concept": "Concept poster: lychee becomes a hanging bulb with white drawn cord/rays."
+  },
+  {
+    "id": "F19-010",
+    "folder": "summer-fruit-visuals",
+    "concept": "Presentation collage: zipper/kayak/lychee/Langra concepts plus distinct watermelon mother holding swaddled jackfruit; seasonal transition."
+  },
+  {
+    "id": "F20-001",
+    "folder": "sun-skin-cream-ad-visual",
+    "concept": "Ad: sunscreen tube as beach traveller wearing hat/sunglasses, with bag and feature callouts."
+  },
+  {
+    "id": "F20-002",
+    "folder": "sun-skin-cream-ad-visual",
+    "concept": "Ad: sunscreen tubes arranged as bouquet above white outlined wrapping/ribbon."
+  },
+  {
+    "id": "F20-003",
+    "folder": "sun-skin-cream-ad-visual",
+    "concept": "Ad: fishing line lifts sunscreen tube from line-drawn water."
+  },
+  {
+    "id": "F20-004",
+    "folder": "sun-skin-cream-ad-visual",
+    "concept": "Ad: healthy and dried vines contrast around tube; with-care/without-care choice."
+  },
+  {
+    "id": "F20-005",
+    "folder": "sun-skin-cream-ad-visual",
+    "concept": "Ad: miniature articulated surfer rides sunscreen tube amid line-drawn waves."
+  },
+  {
+    "id": "F21-001",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: cereal box and bowl with line-drawn skipping rope/legs; price and shop cue."
+  },
+  {
+    "id": "F21-002",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: blue chocolate-biscuit pack on red/white oversized type; price/address."
+  },
+  {
+    "id": "F21-003",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: baby-care pack in stroller against pale blue nursery linework; price."
+  },
+  {
+    "id": "F21-004",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: drone carries milk cartons through sky; delivery-speed message and price."
+  },
+  {
+    "id": "F21-005",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: chicken holds egg, farm linework; freshness and tray price."
+  },
+  {
+    "id": "F21-006",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: natural-harvest bean packets on miniature shelving; collection/pack price."
+  },
+  {
+    "id": "F21-007",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: miniature climbers scale Mountain Bliss yogurt tub; product-name metaphor and cup price."
+  },
+  {
+    "id": "F21-008",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: beef mortadella roll with miniature cows/farm linework; halal/weight/price copy."
+  },
+  {
+    "id": "F21-009",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: miniature construction workers build chocolate slab on gravel; built-for-flavor copy and price."
+  },
+  {
+    "id": "F21-010",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: cookie splits between outlined hands; sharing/indulgence and price."
+  },
+  {
+    "id": "F21-011",
+    "folder": "supermarket-ad-visuals",
+    "concept": "Retail ad: sausage plate on bold red/white oversized type; pack price/address."
+  }
+]
